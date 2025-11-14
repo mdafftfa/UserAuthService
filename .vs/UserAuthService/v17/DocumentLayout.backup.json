@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\daffa\\dev\\@backend\\UserAuthService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\services\\authservicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\services\\authservicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\configs\\applicationconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\configs\\applicationconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\dto\\registerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\dto\\registerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\security\\jwtutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\security\\jwtutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\entity\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\entity\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\entity\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\entity\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\configs\\securityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\configs\\securityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\userauthservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\userauthservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|d:\\daffa\\dev\\@backend\\userauthservice\\userauthservice\\userauthservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4CF4F9B5-B24E-4CF3-8AB8-D19B65937950}|UserAuthService\\UserAuthService.csproj|solutionrelative:userauthservice\\userauthservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 87,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 313,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthServiceHandler.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\services\\AuthServiceHandler.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\services\\AuthServiceHandler.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\services\\AuthServiceHandler.cs",
+              "RelativeToolTip": "UserAuthService\\services\\AuthServiceHandler.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAzwCkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T08:13:09.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\services\\AuthService.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\services\\AuthService.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\services\\AuthService.cs",
+              "RelativeToolTip": "UserAuthService\\services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T08:13:09.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JWTUtil.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\security\\JWTUtil.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\security\\JWTUtil.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\security\\JWTUtil.cs",
+              "RelativeToolTip": "UserAuthService\\security\\JWTUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T08:13:07.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Users.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\entity\\Users.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\entity\\Users.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\entity\\Users.cs",
+              "RelativeToolTip": "UserAuthService\\entity\\Users.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T06:45:01.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\entity\\DbContext.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\entity\\DbContext.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\entity\\DbContext.cs",
+              "RelativeToolTip": "UserAuthService\\entity\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T06:45:01.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\controllers\\AuthController.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\controllers\\AuthController.cs",
+              "RelativeToolTip": "UserAuthService\\controllers\\AuthController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T06:44:57.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserAuthService",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\UserAuthService.csproj",
+              "RelativeDocumentMoniker": "UserAuthService\\UserAuthService.csproj",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\UserAuthService.csproj",
+              "RelativeToolTip": "UserAuthService\\UserAuthService.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-18T06:44:46.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SecurityConfig.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\configs\\SecurityConfig.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\configs\\SecurityConfig.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\configs\\SecurityConfig.cs",
+              "RelativeToolTip": "UserAuthService\\configs\\SecurityConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T06:43:56.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationConfig.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\configs\\ApplicationConfig.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\configs\\ApplicationConfig.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\configs\\ApplicationConfig.cs",
+              "RelativeToolTip": "UserAuthService\\configs\\ApplicationConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T06:43:54.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterResponse.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\dto\\RegisterResponse.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\dto\\RegisterResponse.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\dto\\RegisterResponse.cs",
+              "RelativeToolTip": "UserAuthService\\dto\\RegisterResponse.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T06:37:30.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\dto\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "UserAuthService\\dto\\RegisterDto.cs",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\dto\\RegisterDto.cs",
+              "RelativeToolTip": "UserAuthService\\dto\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T06:37:31.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserAuthService.csproj",
+              "DocumentMoniker": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\UserAuthService.csproj",
+              "RelativeDocumentMoniker": "UserAuthService\\UserAuthService.csproj",
+              "ToolTip": "D:\\daffa\\dev\\@backend\\UserAuthService\\UserAuthService\\UserAuthService.csproj",
+              "RelativeToolTip": "UserAuthService\\UserAuthService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-18T06:37:20.911Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
